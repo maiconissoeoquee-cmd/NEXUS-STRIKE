@@ -106,7 +106,7 @@ function buildFallbackMap() {
 }
 buildFallbackMap();
 
-const player = { x: 0, y: 0, z: 38, yaw: Math.PI, pitch: 0, health: 100, kills: 0, ammo: 30, reserve: 90, reloading: false };
+const player = { x: 0, y: 0, z: 38, yaw: 0, pitch: 0, health: 100, kills: 0, ammo: 30, reserve: 90, reloading: false };
 const keys = Object.create(null);
 const moveInput = { x: 0, y: 0 };
 const bots = [];
