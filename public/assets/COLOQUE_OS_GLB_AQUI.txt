@@ -1,0 +1,7 @@
+Coloque aqui os seus arquivos GLB:
+- de_dust2_-_cs_map.glb
+- soldado.glb
+- terrorista.glb
+- karambit.glb
+
+A configuração está em manifest.json. Não altere os nomes dos arquivos.

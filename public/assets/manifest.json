@@ -1,0 +1,11 @@
+{
+  "map": "/assets/de_dust2_-_cs_map.glb",
+  "mapAutoFit": true,
+  "mapMaxSize": 92,
+  "botA": "/assets/soldado.glb",
+  "botB": "/assets/terrorista.glb",
+  "knife": "/assets/karambit.glb",
+  "botHeight": 1.8,
+  "knifeScale": 0.7,
+  "knifeRotation": [0, 0, 0]
+}

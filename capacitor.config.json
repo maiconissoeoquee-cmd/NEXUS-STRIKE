@@ -1,0 +1,11 @@
+{
+  "appId": "com.nexusstrike.mobile",
+  "appName": "NEXUS STRIKE",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

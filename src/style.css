@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+html,body,#game-root{width:100%;height:100%;margin:0;overflow:hidden;background:#11161a}
+body{font-family:Arial,Helvetica,sans-serif;color:#f2f4f5;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#hud{position:fixed;inset:0;pointer-events:none;z-index:3;text-shadow:0 2px 5px #000}
+.hud-top{position:absolute;top:max(14px,env(safe-area-inset-top));left:18px;right:18px;display:flex;align-items:flex-start;justify-content:space-between}
+.hud-brand{font-weight:900;letter-spacing:3px;font-size:14px;color:#fff}
+.hud-brand span,.menu-panel h1 span{color:#e2a23c}
+.hud-stats{display:flex;gap:16px}
+.hud-stats div{min-width:52px;display:flex;flex-direction:column;align-items:center;background:#10171dcc;border:1px solid #ffffff20;border-radius:6px;padding:6px 10px}
+.hud-stats small{font-size:8px;letter-spacing:1.5px;color:#aab4bc}
+.hud-stats b{font-size:18px;margin-top:2px}
+#crosshair{position:absolute;left:50%;top:50%;width:20px;height:20px;transform:translate(-50%,-50%)}
+#crosshair i{position:absolute;background:#fff;box-shadow:0 0 4px #000}
+#crosshair i:nth-child(1){width:2px;height:7px;left:9px;top:0}
+#crosshair i:nth-child(2){width:2px;height:7px;left:9px;bottom:0}
+#crosshair i:nth-child(3){width:7px;height:2px;left:0;top:9px}
+#crosshair i:nth-child(4){width:7px;height:2px;right:0;top:9px}
+.hud-bottom{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:18px;right:18px;display:flex;align-items:flex-end;justify-content:space-between}
+#status{font-size:10px;letter-spacing:2px;color:#e8b15c;font-weight:800}
+.ammo{display:flex;align-items:baseline;gap:4px;background:#10171dcc;border:1px solid #ffffff20;border-radius:6px;padding:6px 10px}
+.ammo b{font-size:24px}.ammo span{font-size:12px;color:#aab4bc}
+#toast{position:absolute;left:50%;top:19%;transform:translateX(-50%);font-size:13px;font-weight:900;letter-spacing:2px;color:#ffe0a0;opacity:0;transition:opacity .2s;text-align:center;white-space:nowrap}
+#look-pad{display:none;position:fixed;z-index:2;right:0;top:0;width:58%;height:100%;touch-action:none}
+#touch-controls{display:none;position:fixed;inset:0;z-index:4;pointer-events:none}
+#move-pad{position:absolute;left:max(22px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));width:132px;height:132px;border:2px solid #ffffff55;background:#14202b55;border-radius:50%;pointer-events:auto;touch-action:none}
+#stick{position:absolute;left:50%;top:50%;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;background:#d89c43aa;border:2px solid #ffe0a0}
+.touch-right{position:absolute;right:max(20px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));display:flex;align-items:flex-end;gap:10px;pointer-events:auto}
+.touch-right button{border:1px solid #ffffff88;color:white;font-weight:900;letter-spacing:1px;background:#1b2938cc;backdrop-filter:blur(8px);touch-action:none}
+#shoot{width:82px;height:82px;border-radius:50%;background:#a74330dd;border:2px solid #ffd2a8;font-size:12px}
+.touch-small{height:42px;padding:0 10px;border-radius:8px;font-size:9px}
+#start-screen{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:linear-gradient(115deg,#080d12ee,#101a22dd),radial-gradient(circle at 75% 30%,#73502b66,transparent 55%)}
+.menu-panel{width:min(540px,92vw);padding:34px 28px;text-align:center;background:#101820eF;border:1px solid #ffffff24;border-radius:12px;box-shadow:0 24px 80px #0009}
+.eyebrow{font-size:10px;letter-spacing:4px;color:#e2a23c;font-weight:900}
+.menu-panel h1{font-size:clamp(34px,9vw,58px);letter-spacing:3px;margin:12px 0}
+.menu-panel p{font-size:13px;letter-spacing:3px;color:#dce2e6;font-weight:800}
+.menu-info{font-size:9px;letter-spacing:2px;color:#8d9aa4;margin:22px 0}
+#play{width:100%;height:54px;border:0;border-radius:6px;background:#d69536;color:#14181b;font-weight:900;letter-spacing:2px;font-size:13px}
+.instructions{display:flex;flex-direction:column;gap:9px;margin-top:22px;color:#9da9b3;font-size:10px;line-height:1.5}
+.instructions b{color:#f4bd66;margin-right:5px}
+#loading-note{font-size:9px;color:#6f7e88;margin-top:18px}
+@media(pointer:coarse),(max-width:800px){#touch-controls{display:block}#look-pad{display:block}.hud-brand{font-size:11px}.hud-stats{gap:5px}.hud-stats div{min-width:44px;padding:5px 6px}.hud-stats b{font-size:15px}.hud-stats small{font-size:7px}.instructions{font-size:9px}.menu-panel{padding:27px 20px}}
+@media(orientation:portrait) and (pointer:coarse){.menu-panel:after{content:"Para melhor controle, gire o celular na horizontal.";display:block;margin-top:14px;color:#e6b96f;font-size:10px}}

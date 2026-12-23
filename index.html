@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#101419">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>NEXUS STRIKE</title>
+</head>
+<body>
+  <div id="game-root"></div>
+
+  <div id="hud">
+    <div class="hud-top">
+      <div class="hud-brand">NEXUS <span>STRIKE</span></div>
+      <div class="hud-stats">
+        <div><small>VIDA</small><b id="health">100</b></div>
+        <div><small>ELIMINAÇÕES</small><b id="kills">0</b></div>
+        <div><small>HOSTIS</small><b id="enemies">5</b></div>
+      </div>
+    </div>
+    <div id="crosshair"><i></i><i></i><i></i><i></i></div>
+    <div class="hud-bottom">
+      <div id="status">ÁREA HOSTIL</div>
+      <div class="ammo"><b id="ammo">30</b><span>/ 90</span></div>
+    </div>
+    <div id="toast" aria-live="polite"></div>
+  </div>
+
+  <div id="look-pad" aria-label="Arraste para mirar"></div>
+  <div id="touch-controls">
+    <div id="move-pad"><div id="stick"></div></div>
+    <div class="touch-right">
+      <button id="reload" class="touch-small">RECARREGAR</button>
+      <button id="swap" class="touch-small">FACA</button>
+      <button id="shoot">ATIRAR</button>
+    </div>
+  </div>
+
+  <div id="start-screen">
+    <div class="menu-panel">
+      <div class="eyebrow">OPERAÇÃO OFFLINE</div>
+      <h1>NEXUS <span>STRIKE</span></h1>
+      <p>ELIMINE TODOS OS HOSTIS</p>
+      <div class="menu-info">FPS TÁTICO · 3D · MOBILE</div>
+      <button id="play">INICIAR PARTIDA</button>
+      <div class="instructions">
+        <span><b>PC</b> WASD mover · Mouse mirar · Clique atirar · R recarregar · 1/2 armas</span>
+        <span><b>CELULAR</b> Joystick mover · Arraste à direita mirar · ATIRAR disparar</span>
+      </div>
+      <div id="loading-note">Carregando cenário e modelos disponíveis…</div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
